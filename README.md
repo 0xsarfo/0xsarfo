@@ -8,7 +8,7 @@
 [![X](https://img.shields.io/badge/X-@elliotcore-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/elliotcore)
 [![TrustCheck](https://img.shields.io/badge/TrustCheck-trustcheckapp.com-1F6FEB?style=flat-square)](https://trustcheckapp.com)
 
-I write documentation for APIs, SDKs and developer platforms. My job is to take what engineers know and turn it into pages a developer can follow on the first try: quickstarts, API references, integration guides and the error pages.
+I have written documentation for APIs, SDKs and developer platforms since 2020. My job is to take what engineers know and turn it into pages a developer can follow on the first try: quickstarts, API references, integration guides and the error pages.
 
 ---
 
@@ -29,6 +29,8 @@ I write documentation for APIs, SDKs and developer platforms. My job is to take 
 | Monoscope (formerly APIToolkit) | Technical Writer | 2023 to 2024 |
 | Turing | Technical Writer | 2023 to 2024 |
 | Hazelbase | Contract Technical Writer | 2023 to 2024 |
+| Linuxstans | Freelance Technical Writer | 2022 |
+| Independent | Freelance Technical Writer | 2020 to 2022 |
 
 ### TrustCheck
 
