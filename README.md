@@ -8,7 +8,7 @@
 [![X](https://img.shields.io/badge/X-@elliotcore-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/elliotcore)
 [![TrustCheck](https://img.shields.io/badge/TrustCheck-trustcheckapp.com-1F6FEB?style=flat-square)](https://trustcheckapp.com)
 
-I write documentation for APIs, SDKs and developer platforms. My job is to take what engineers know and turn it into pages a developer can follow on the first try: quickstarts, API references, integration guides and the error pages people land on at 2 a.m.
+I write documentation for APIs, SDKs and developer platforms. My job is to take what engineers know and turn it into pages a developer can follow on the first try: quickstarts, API references, integration guides and the error pages.
 
 ---
 
