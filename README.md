@@ -34,10 +34,16 @@ Shorter, and each line tells the reader what to do next.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="840" alt="9,861 followers on DEV, 10.3K followers on X, 74,135 views on my DEV articles, 37 merged PRs to Monoscope's site, 201 guides published on TrustCheck, 56 articles on DEV">
+  <img src="assets/stats-light.svg" width="840" alt="34M impressions on X, 10.3K followers on X, 755K views on my 4 X articles, 9,861 followers on DEV, 74,135 views on my DEV articles, 37 merged PRs to Monoscope's site, 640K views on one investigation, 201 guides published on TrustCheck, 56 articles on DEV">
 </picture>
 
-About 20,000 developers follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore). The free-APIs article alone drew 432 reactions.
+About 20,000 people follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore), where my posts have passed 34 million impressions.
+
+On X I also write long-form investigations built from court documents, parliamentary records and public audits, then explain them in plain words:
+
+- [The person Ghana hired to manage a $72 million government software project had no university degree](https://x.com/elliotcore/status/2035598116695552250) · 640K views
+- [Ghana gave a tin tomato importer $178 million to monitor its entire telecom sector](https://x.com/elliotcore/status/2035960599318835218) · 82K views
+- [Ghana gave a French billionaire a port for free. Then lost $4.1 billion of state funds](https://x.com/elliotcore/status/2048651374913544295) · 30K views
 
 I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an OpenAPI 3.1 spec and a Postman collection. Upstream, my docs fixes are merged in [Stagehand](https://github.com/browserbase/stagehand/pull/3626) and [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), with more in review at Laravel, PostHog, Sentry, Deno, n8n and Drizzle.
 
