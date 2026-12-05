@@ -1,6 +1,6 @@
 <h1>Elliot Brenya Sarfo</h1>
 
-**Enterprise Technical Writer and Documentation Engineer** · Founder of [TrustCheck](https://trustcheckapp.com) · Accra, Ghana
+**Enterprise Technical Writer and Documentation Engineer** · Accra, Ghana · writing developer docs since 2020
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-elliotwrites.vercel.app-111111?style=flat-square)](https://elliotwrites.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-elliot--brenya--sarfo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elliot-brenya-sarfo)
@@ -8,18 +8,37 @@
 [![X](https://img.shields.io/badge/X-@elliotcore-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/elliotcore)
 [![TrustCheck](https://img.shields.io/badge/TrustCheck-trustcheckapp.com-1F6FEB?style=flat-square)](https://trustcheckapp.com)
 
-I have written documentation for APIs, SDKs and developer platforms since 2020. My job is to take what engineers know and turn it into pages a developer can follow on the first try: quickstarts, API references, integration guides and the error pages.
+I write the pages developers open when something has to work today: the quickstart, the auth guide, the error reference at 2 a.m. My test for a page is simple. A developer who has never seen the product should get a successful call on the first try, without opening a support ticket and without asking a colleague what I meant.
+
+I also build and run [TrustCheck](https://trustcheckapp.com), so I know the other side of the docs too: I write the API, ship it, answer the support emails, and fix the page that caused them.
 
 ---
 
-### What I do
+### How I edit
 
-- **API documentation:** references, quickstarts, authentication and error guides, OpenAPI 3.1 specs and Postman collections
-- **Developer guides:** integration walkthroughs that go from API key to a working result
-- **Docs engineering:** docs-as-code with Markdown/MDX, Git and CI, with automated link checks
-- **Open source:** user and contributor guides, plus documentation fixes in projects I use
+Every word has to do a job. This is what a pass with my red pen looks like on a typical first draft:
 
-### Experience
+```diff
+- In order to be able to make authenticated requests, it is necessary that you first obtain an API key from the dashboard.
++ Get an API key from the dashboard. Send it in the Authorization header.
+
+- Please note that the request may potentially fail if the rate limit has been exceeded.
++ Over the limit, the API returns 429. Wait for the number of seconds in Retry-After, then retry.
+```
+
+Shorter, and each line tells the reader what to do next.
+
+### The record
+
+| | |
+|---|---|
+| **37 merged pull requests** to Monoscope's (formerly APIToolkit) site | Guides, feature pages and the API observability series, Dec 2023 to Mar 2024 |
+| **56 articles on DEV** | 1,061 reactions; the free-APIs piece alone has 432 |
+| **201 published guides** on TrustCheck | Plain-language guides for Ghanaian buyers, in a library I run end to end |
+| **A full public API reference** | [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, auth, sandbox, errors, rate limits, pagination, versioning, OpenAPI 3.1 and Postman |
+| **Docs fixes merged upstream** | [Stagehand](https://github.com/browserbase/stagehand/pull/3626) and [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), with more in review at Laravel, PostHog, Sentry, Deno, n8n and Drizzle |
+
+### Where I've written
 
 | Company | Role | Years |
 |---|---|---|
@@ -32,33 +51,27 @@ I have written documentation for APIs, SDKs and developer platforms since 2020. 
 | Linuxstans | Freelance Technical Writer | 2022 |
 | Independent | Freelance Technical Writer | 2020 to 2022 |
 
-### TrustCheck
-
-I founded [TrustCheck](https://trustcheckapp.com), Ghana's business trust platform. Before paying, people check a business, phone number, social handle, website, licence or price, and businesses claim their pages, get verified and reply to reviews. I built it and run it: Laravel, PHP and MySQL, an installed web app, and a public [developer API](https://trustcheckapp.com/developers/docs) with reference, quickstart, sandbox and versioning docs.
-
 ### Selected work
 
-| Work | What it is |
-|---|---|
-| [TrustCheck API docs](https://trustcheckapp.com/developers/docs) | Reference, quickstart, sandbox, errors and versioning, with OpenAPI 3.1 and Postman |
-| [ZapCap API guide](https://dev.to/elliot_brenya/how-to-use-zapcap-api-api-for-subtitles-4ln7) | Developer guide to the subtitle API, from key to finished video |
-| [Swagger docs from live traffic](https://www.linkedin.com/pulse/generate-swagger-docs-easily-apitoolkits-live-traffic-elliot-brenya-qobzf) | Monoscope (APIToolkit) article on generating API docs from real requests |
-| [Fivebars](https://github.com/0xsarfo/fivebars) | User and contributor guides for an open-source internet dashboard for macOS and Windows |
-| [Hazelbase email lookup extension](https://dev.to/elliot_brenya/how-to-build-email-lookup-extension-for-chrome-using-hazelbase-apis-3lil) | Tutorial: building a Chrome extension on the Hazelbase APIs |
+- **[TrustCheck API docs](https://trustcheckapp.com/developers/docs).** A complete reference I designed, wrote and keep in step with the code, from first key to versioning policy.
+- **[ZapCap API guide](https://dev.to/elliot_brenya/how-to-use-zapcap-api-api-for-subtitles-4ln7).** From API key to a finished subtitled video, one request at a time.
+- **[Swagger docs from live traffic](https://www.linkedin.com/pulse/generate-swagger-docs-easily-apitoolkits-live-traffic-elliot-brenya-qobzf).** How Monoscope turns real requests into API documentation.
+- **[Hazelbase email lookup extension](https://dev.to/elliot_brenya/how-to-build-email-lookup-extension-for-chrome-using-hazelbase-apis-3lil).** A tutorial that ends with a working Chrome extension.
+- **[Fivebars](https://github.com/0xsarfo/fivebars).** User and contributor guides for my open-source internet dashboard for macOS and Windows.
 
-### Writing
+### What I bring to a docs team
 
-56 articles on [DEV](https://dev.to/elliot_brenya) since 2021. A few:
+- **API documentation:** references, quickstarts, authentication and error guides, OpenAPI 3.1, Postman collections
+- **Docs as code:** Markdown and MDX in Git, reviewed in pull requests, with link checks in CI
+- **Docs maintenance:** I find broken anchors and stale examples before your users do, then send the fix
+- **Engineering fluency:** I read the source, run the request and test every snippet before it ships
+
+### Recent writing
 
 - [I Gave My Startup 6 AI Employees. They Talked More Than They Worked.](https://dev.to/elliot_brenya/i-gave-my-startup-6-ai-employees-they-talked-more-than-they-worked-480p)
 - [Sync Obsidian Across Your Devices For Free, With GitHub And A Bit Of Nerve](https://dev.to/elliot_brenya/sync-obsidian-across-your-devices-for-free-with-github-and-a-bit-of-nerve-4hdm)
 - [These 11 free APIs will take your programming projects to the next level](https://dev.to/elliot_brenya/these-10-free-apis-will-take-your-programming-projects-to-the-next-level-5g24)
-- [Building a Progressive Web App with React](https://dev.to/elliot_brenya/building-a-progressive-web-app-with-react-ifd)
-
-### Open source
-
-- [rrweb](https://github.com/rrweb-io/rrweb): fixed the guide link in the privacy recipe ([#2063](https://github.com/rrweb-io/rrweb/pull/2063), merged)
 
 ---
 
-Open to documentation contracts and technical writing work with SaaS and developer-tool teams. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/elliot-brenya-sarfo) or through my [portfolio](https://elliotwrites.vercel.app).
+I take documentation contracts and technical writing work with SaaS and developer-tool teams. If your docs generate support tickets, send me the page. [LinkedIn](https://www.linkedin.com/in/elliot-brenya-sarfo) or my [portfolio](https://elliotwrites.vercel.app) is the fastest way to reach me.
