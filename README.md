@@ -30,37 +30,27 @@ Every word has to do a job. This is what a pass with my red pen looks like on a 
 
 Shorter, and each line tells the reader what to do next.
 
-### Audience
+### In numbers
 
-About 20,000 people follow my writing across DEV and X.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="840" alt="9,861 followers on DEV, 10.3K followers on X, 74,135 views on my DEV articles, 37 merged PRs to Monoscope's site, 201 guides published on TrustCheck, 56 articles on DEV">
+</picture>
 
-| Platform | Reach |
-|---|---|
-| **9,861 followers on [DEV](https://dev.to/elliot_brenya)** | 74,135 post views, 1,056 reactions, 193 comments |
-| **10.3K followers on [X](https://x.com/elliotcore)** | Developer tools, AI and the tech scene in Ghana |
+About 20,000 developers follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore). The free-APIs article alone drew 432 reactions.
 
-### The record
-
-| What | Details |
-|---|---|
-| **37 merged pull requests** to Monoscope's (formerly APIToolkit) site | Guides, feature pages and the API observability series, Dec 2023 to Mar 2024 |
-| **56 articles on DEV** | The free-APIs piece alone has 432 reactions |
-| **201 published guides** on TrustCheck | Plain-language guides for Ghanaian buyers, in a library I run end to end |
-| **A full public API reference** | [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, auth, sandbox, errors, rate limits, pagination, versioning, OpenAPI 3.1 and Postman |
-| **Docs fixes merged upstream** | [Stagehand](https://github.com/browserbase/stagehand/pull/3626) and [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), with more in review at Laravel, PostHog, Sentry, Deno, n8n and Drizzle |
+I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an OpenAPI 3.1 spec and a Postman collection. Upstream, my docs fixes are merged in [Stagehand](https://github.com/browserbase/stagehand/pull/3626) and [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), with more in review at Laravel, PostHog, Sentry, Deno, n8n and Drizzle.
 
 ### Where I've written
 
-| Company | Role | Years |
-|---|---|---|
-| Enterprise software | Enterprise Technical Writer | 2025 to now |
-| ZapCap | Technical Writer | 2024 |
-| Greenlight Coverage | Contract Technical Writer | 2024 |
-| Monoscope (formerly APIToolkit) | Technical Writer | 2023 to 2024 |
-| Turing | Technical Writer | 2023 to 2024 |
-| Hazelbase | Contract Technical Writer | 2023 to 2024 |
-| Linuxstans | Freelance Technical Writer | 2022 |
-| Independent | Freelance Technical Writer | 2020 to 2022 |
+**Enterprise software** · Enterprise Technical Writer · 2025 to now<br>
+**ZapCap** · Technical Writer · 2024<br>
+**Greenlight Coverage** · Contract Technical Writer · 2024<br>
+**Monoscope** (formerly APIToolkit) · Technical Writer · 2023 to 2024<br>
+**Turing** · Technical Writer · 2023 to 2024<br>
+**Hazelbase** · Contract Technical Writer · 2023 to 2024<br>
+**Linuxstans** · Freelance Technical Writer · 2022<br>
+**Independent** · Freelance Technical Writer · 2020 to 2022
 
 ### Selected work
 
