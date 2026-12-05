@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="464" viewBox="0 0 840 464">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif}.hero{font-size:132px;font-weight:800;letter-spacing:-6px}.big{font-size:64px;font-weight:800;letter-spacing:-2.5px}.mid{font-size:52px;font-weight:800;letter-spacing:-2px}.l{font-size:15px}.lb{font-size:15px;font-weight:600}</style>
+<line x1="0" y1="1.5" x2="840" y2="1.5" stroke="#f0f6fc" stroke-width="3"/>
+<text class="hero" x="-4" y="140" fill="#f0f6fc">34M</text>
+<text class="lb" x="0" y="176" fill="#f0f6fc">impressions on my posts on X</text>
+<text class="l" x="0" y="198" fill="#9198a1">since joining X in December 2020</text>
+<line x1="430" y1="28" x2="430" y2="206" stroke="#3d444d"/>
+<text class="big" x="456" y="86" fill="#f0f6fc">755K</text>
+<text class="l" x="460" y="110" fill="#9198a1">views on 4 long-form X articles</text>
+<text class="big" x="456" y="178" fill="#f0f6fc">640K</text>
+<text class="l" x="460" y="202" fill="#9198a1">views on a single investigation</text>
+<line x1="0" y1="226" x2="840" y2="226" stroke="#f0f6fc" stroke-width="1.5"/>
+<text class="mid" x="-2.0" y="294" fill="#f0f6fc">10.3K</text>
+<text class="l" x="0.0" y="320" fill="#9198a1">follow me on X</text>
+<line x1="210.0" y1="242" x2="210.0" y2="328" stroke="#3d444d"/>
+<text class="mid" x="230.0" y="294" fill="#f0f6fc">9,861</text>
+<text class="l" x="232.0" y="320" fill="#9198a1">follow me on DEV</text>
+<line x1="420.0" y1="242" x2="420.0" y2="328" stroke="#3d444d"/>
+<text class="mid" x="440.0" y="294" fill="#f0f6fc">74,135</text>
+<text class="l" x="442.0" y="320" fill="#9198a1">reads on DEV</text>
+<line x1="630.0" y1="242" x2="630.0" y2="328" stroke="#3d444d"/>
+<text class="mid" x="650.0" y="294" fill="#f0f6fc">37</text>
+<text class="l" x="652.0" y="320" fill="#9198a1">PRs merged at Monoscope</text>
+<line x1="0" y1="344" x2="840" y2="344" stroke="#3d444d"/>
+<text class="mid" x="-2.0" y="412" fill="#f0f6fc">201</text>
+<text class="l" x="0.0" y="438" fill="#9198a1">guides on TrustCheck</text>
+<line x1="210.0" y1="360" x2="210.0" y2="446" stroke="#3d444d"/>
+<text class="mid" x="230.0" y="412" fill="#f0f6fc">56</text>
+<text class="l" x="232.0" y="438" fill="#9198a1">articles on DEV</text>
+<line x1="420.0" y1="360" x2="420.0" y2="446" stroke="#3d444d"/>
+<text class="mid" x="440.0" y="412" fill="#f0f6fc">7</text>
+<text class="l" x="442.0" y="438" fill="#9198a1">teams I have written for</text>
+<line x1="630.0" y1="360" x2="630.0" y2="446" stroke="#3d444d"/>
+<text class="mid" x="650.0" y="412" fill="#f0f6fc">6</text>
+<text class="l" x="652.0" y="438" fill="#9198a1">years writing docs</text>
+<line x1="0" y1="463" x2="840" y2="463" stroke="#3d444d"/>
+</svg>
