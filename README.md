@@ -33,8 +33,8 @@ Shorter, and each line tells the reader what to do next.
 ### In numbers
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2">
-  <img src="assets/stats-light.svg?v=2" width="840" alt="34M impressions on X, 10.3K followers on X, 755K views on my 4 X articles, 9,861 followers on DEV, 74,135 views on my DEV articles, 37 merged PRs to Monoscope's site, 640K views on one investigation, 201 guides published on TrustCheck, 56 articles on DEV">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+  <img src="assets/numbers-light.svg" width="840" alt="34M impressions on X, 10.3K followers on X, 755K views on my 4 X articles, 9,861 followers on DEV, 74,135 views on my DEV articles, 37 merged PRs to Monoscope's site, 640K views on one investigation, 201 guides published on TrustCheck, 56 articles on DEV">
 </picture>
 
 About 20,000 people follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore), where my posts have passed 34 million impressions.
@@ -49,14 +49,10 @@ I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/develop
 
 ### Where I've written
 
-**Enterprise software** · Enterprise Technical Writer · 2025 to now<br>
-**ZapCap** · Technical Writer · 2024<br>
-**Greenlight Coverage** · Contract Technical Writer · 2024<br>
-**Monoscope** (formerly APIToolkit) · Technical Writer · 2023 to 2024<br>
-**Turing** · Technical Writer · 2023 to 2024<br>
-**Hazelbase** · Contract Technical Writer · 2023 to 2024<br>
-**Linuxstans** · Freelance Technical Writer · 2022<br>
-**Independent** · Freelance Technical Writer · 2020 to 2022
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="840" alt="Enterprise software, Enterprise Technical Writer, 2025 to now. ZapCap, Technical Writer, 2024. Greenlight Coverage, Contract Technical Writer, 2024. Monoscope (formerly APIToolkit), Technical Writer, 2023 to 2024. Turing, Technical Writer, 2023 to 2024. Hazelbase, Contract Technical Writer, 2023 to 2024. Linuxstans, Freelance Technical Writer, 2022. Independent, Freelance Technical Writer, 2020 to 2022.">
+</picture>
 
 ### Selected work
 
@@ -68,10 +64,7 @@ I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/develop
 
 ### What I bring to a docs team
 
-- **API documentation:** references, quickstarts, authentication and error guides, OpenAPI 3.1, Postman collections
-- **Docs as code:** Markdown and MDX in Git, reviewed in pull requests, with link checks in CI
-- **Docs maintenance:** I find broken anchors and stale examples before your users do, then send the fix
-- **Engineering fluency:** I read the source, run the request and test every snippet before it ships
+API references, quickstarts, auth and error guides, OpenAPI 3.1 specs and Postman collections, written as docs as code in Markdown and MDX and reviewed in pull requests like the rest of the codebase. I read the source and run the request before I document it, and I keep hunting for broken anchors and stale examples after a page ships.
 
 ### Recent writing
 
