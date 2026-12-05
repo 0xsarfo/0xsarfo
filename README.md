@@ -19,18 +19,20 @@ I also build and run [TrustCheck](https://trustcheckapp.com), so I know the othe
 Every word has to do a job. This is what a pass with my red pen looks like on a typical first draft:
 
 ```diff
-- In order to be able to make authenticated requests, it is necessary that you first obtain an API key from the dashboard.
+- In order to make authenticated requests, it is necessary
+- that you first obtain an API key from the dashboard.
 + Get an API key from the dashboard. Send it in the Authorization header.
 
-- Please note that the request may potentially fail if the rate limit has been exceeded.
-+ Over the limit, the API returns 429. Wait for the number of seconds in Retry-After, then retry.
+- Please note that the request may potentially fail
+- if the rate limit has been exceeded.
++ Over the limit you get a 429. Wait for Retry-After seconds, then retry.
 ```
 
 Shorter, and each line tells the reader what to do next.
 
 ### The record
 
-| | |
+| What | Details |
 |---|---|
 | **37 merged pull requests** to Monoscope's (formerly APIToolkit) site | Guides, feature pages and the API observability series, Dec 2023 to Mar 2024 |
 | **56 articles on DEV** | 1,061 reactions; the free-APIs piece alone has 432 |
