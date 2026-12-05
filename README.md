@@ -39,7 +39,7 @@ Shorter, and each line tells the reader what to do next.
 
 About 20,000 people follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore), where my posts have passed 34 million impressions.
 
-On X I also write long-form investigations built from court documents, parliamentary records and public audits, then explain them in plain words:
+On X I also write long-form investigations built from public reports, court documents and parliamentary records, then explain them in plain words:
 
 - [The person Ghana hired to manage a $72 million government software project had no university degree](https://x.com/elliotcore/status/2035598116695552250) · 640K views
 - [Ghana gave a tin tomato importer $178 million to monitor its entire telecom sector](https://x.com/elliotcore/status/2035960599318835218) · 82K views
