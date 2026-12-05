@@ -33,8 +33,8 @@ Shorter, and each line tells the reader what to do next.
 ### In numbers
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-  <img src="assets/numbers-light.svg" width="840" alt="34M impressions on my posts on X since December 2020. 755K views on 4 long-form X articles. 640K views on a single investigation. 10.3K followers on X. 9,861 followers on DEV. 74,135 reads on DEV. 37 PRs merged at Monoscope. 201 guides on TrustCheck. 56 articles on DEV. 7 teams written for. 6 years writing docs.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+  <img src="assets/impact-light.svg" width="840" alt="34M impressions on my posts on X since December 2020. 755K views on 4 long-form X articles. 640K views on a single investigation. 10.3K followers on X. 9,861 followers on DEV. 74,135 reads on DEV. 37 PRs merged at Monoscope. 201 guides on TrustCheck. 56 articles on DEV. 7 teams written for. 6 years writing docs.">
 </picture>
 
 About **20,000** people follow what I write, on [DEV](https://dev.to/elliot_brenya) and on [X](https://x.com/elliotcore), where my posts have passed **34 million** impressions.
