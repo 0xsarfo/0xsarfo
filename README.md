@@ -32,7 +32,9 @@ Shorter, and each line tells the reader what to do next.
 
 ### Audience
 
-| 20K+ readers follow my work | |
+About 20,000 people follow my writing across DEV and X.
+
+| Platform | Reach |
 |---|---|
 | **9,861 followers on [DEV](https://dev.to/elliot_brenya)** | 74,135 post views, 1,056 reactions, 193 comments |
 | **10.3K followers on [X](https://x.com/elliotcore)** | Developer tools, AI and the tech scene in Ghana |
