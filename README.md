@@ -30,12 +30,19 @@ Every word has to do a job. This is what a pass with my red pen looks like on a 
 
 Shorter, and each line tells the reader what to do next.
 
+### Audience
+
+| 20K+ readers follow my work | |
+|---|---|
+| **9,861 followers on [DEV](https://dev.to/elliot_brenya)** | 74,135 post views, 1,056 reactions, 193 comments |
+| **10.3K followers on [X](https://x.com/elliotcore)** | Developer tools, AI and the tech scene in Ghana |
+
 ### The record
 
 | What | Details |
 |---|---|
 | **37 merged pull requests** to Monoscope's (formerly APIToolkit) site | Guides, feature pages and the API observability series, Dec 2023 to Mar 2024 |
-| **56 articles on DEV** | 1,061 reactions; the free-APIs piece alone has 432 |
+| **56 articles on DEV** | The free-APIs piece alone has 432 reactions |
 | **201 published guides** on TrustCheck | Plain-language guides for Ghanaian buyers, in a library I run end to end |
 | **A full public API reference** | [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, auth, sandbox, errors, rate limits, pagination, versioning, OpenAPI 3.1 and Postman |
 | **Docs fixes merged upstream** | [Stagehand](https://github.com/browserbase/stagehand/pull/3626) and [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), with more in review at Laravel, PostHog, Sentry, Deno, n8n and Drizzle |
