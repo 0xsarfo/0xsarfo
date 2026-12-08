@@ -45,7 +45,7 @@ On X I also write long-form investigations built from public reports, court docu
 - [Ghana gave a tin tomato importer $178 million to monitor its entire telecom sector](https://x.com/elliotcore/status/2035960599318835218) · **82K views**
 - [Ghana gave a French billionaire a port for free. Then lost $4.1 billion of state funds](https://x.com/elliotcore/status/2048651374913544295) · **30K views**
 
-I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an OpenAPI 3.1 spec and a Postman collection. Upstream, my docs fixes are merged in [Stagehand](https://github.com/browserbase/stagehand/pull/3626), [rrweb](https://github.com/rrweb-io/rrweb/pull/2063) and [PostHog](https://github.com/PostHog/posthog.com/pull/23299), with more in review at Laravel, Sentry, Deno, n8n and Drizzle.
+I wrote and maintain the [TrustCheck API docs](https://trustcheckapp.com/developers/docs): quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an OpenAPI 3.1 spec and a Postman collection. Upstream, my docs fixes are merged in [Stagehand](https://github.com/browserbase/stagehand/pull/3626), [rrweb](https://github.com/rrweb-io/rrweb/pull/2063), [PostHog](https://github.com/PostHog/posthog.com/pull/23299) and [n8n](https://github.com/n8n-io/n8n-docs/pull/5875), with more in review at Laravel, Sentry, Deno and Drizzle.
 
 ### Where I've written
 
