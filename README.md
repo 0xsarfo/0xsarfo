@@ -32,7 +32,7 @@ Shorter, and each line tells the reader what to do next.
 
 ### Selected work
 
-- **[TrustCheck API docs](https://trustcheckapp.com/developers/docs).** A complete reference I designed, wrote and keep in step with the code: quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an [OpenAPI 3.1 spec](https://trustcheckapp.com/api/v1/openapi.json) and a [Postman collection](https://trustcheckapp.com/api/v1/postman.json).
+- **[TrustCheck API docs](https://trustcheckapp.com/developers/docs).** A complete reference I designed, wrote and keep in step with the code: quickstart, authentication, sandbox, errors, rate limits, pagination and versioning, with an [OpenAPI 3.1 spec](https://trustcheckapp.com/api/v1/openapi.json) and a [Postman collection](https://trustcheckapp.com/api/v1/postman.json). The [docs repo](https://github.com/0xsarfo/trustcheck-api-docs) checks its examples against the live sandbox.
 - **[ZapCap API guide](https://dev.to/elliot_brenya/how-to-use-zapcap-api-api-for-subtitles-4ln7).** From API key to a finished subtitled video, one request at a time.
 - **[Swagger docs from live traffic](https://www.linkedin.com/pulse/generate-swagger-docs-easily-apitoolkits-live-traffic-elliot-brenya-qobzf).** How Monoscope turns real requests into API documentation.
 - **[Hazelbase email lookup extension](https://dev.to/elliot_brenya/how-to-build-email-lookup-extension-for-chrome-using-hazelbase-apis-3lil).** A tutorial that ends with a working Chrome extension.
